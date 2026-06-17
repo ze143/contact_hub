@@ -1,0 +1,863 @@
+/* global */
+*,
+*::after,
+*::before {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-padding-top: 80px;
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background-color: rgba(128, 128, 128, 0.281);
+  font-family: "Inter", sans-serif;
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  font-size: 20px;
+  font-weight: bolder;
+  overflow-x: clip;
+  background-color: #f7f9fc;
+}
+
+html {
+  direction: ltr;
+}
+
+::-webkit-scrollbar {
+  display: none;
+}
+
+.ibm-plex-sans-arabic-thin {
+  font-family: "IBM Plex Sans Arabic", sans-serif;
+  font-weight: 100;
+  font-style: normal;
+}
+
+.ibm-plex-sans-arabic-extralight {
+  font-family: "IBM Plex Sans Arabic", sans-serif;
+  font-weight: 200;
+  font-style: normal;
+}
+
+.ibm-plex-sans-arabic-light {
+  font-family: "IBM Plex Sans Arabic", sans-serif;
+  font-weight: 300;
+  font-style: normal;
+}
+
+.ibm-plex-sans-arabic-regular {
+  font-family: "IBM Plex Sans Arabic", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.ibm-plex-sans-arabic-medium {
+  font-family: "IBM Plex Sans Arabic", sans-serif;
+  font-weight: 500;
+  font-style: normal;
+}
+
+.ibm-plex-sans-arabic-semibold {
+  font-family: "IBM Plex Sans Arabic", sans-serif;
+  font-weight: 600;
+  font-style: normal;
+}
+
+.ibm-plex-sans-arabic-bold {
+  font-family: "IBM Plex Sans Arabic", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+}
+
+/* nav */
+nav {
+  background-color: #fefefe !important;
+}
+
+.navbar-brand {
+  font-weight: bolder;
+}
+
+.navbar-brand span {
+  color: #8228fe;
+}
+
+.content-icon {
+  background-color: #8228fe;
+  color: white;
+  border-radius: 20%;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.content-text p {
+  color: gray;
+  font-weight: bolder;
+  font-size: 11px;
+}
+
+.right-side .image {
+  width: 50px;
+  height: 50px;
+}
+
+.right-side img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 20%;
+  border: 1px solid orange;
+}
+
+.right-side .button button {
+  background-color: #8228fe;
+  color: white;
+  font-weight: bolder;
+  border: 1px solid #8228fe;
+  border-radius: 8%;
+  padding: 10px;
+  height: 50px;
+  width: 150px;
+}
+
+.right-side .button button:hover {
+  transform: translateX(5px) translateY(-5px);
+  transition: all 0.3s ease;
+  box-shadow: 0px 15px 13px -7px rgba(177, 21, 209, 0.11);
+}
+
+/* section 1 */
+.section-1 {
+  padding: 20px 0;
+  background-color: #f7f9fc;
+}
+
+.section-1 .card-1,
+.section-1 .card-2,
+.section-1 .card-3 {
+  border: none;
+  background-color: white;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: -2px 4px 20px 11px rgba(0, 0, 0, 0.08);
+}
+
+.section-1 .card-1 .content-icon-card i {
+  background-color: #1c6aff;
+  color: white;
+  border-radius: 20%;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.section-1 .card-1 .card-body-content h5 {
+  color: gray;
+  font-weight: bolder;
+  font-size: 11px;
+}
+
+.section-1 .card-1 .card-body-content p {
+  color: black;
+  font-weight: bolder;
+  font-size: 30px;
+}
+
+.section-1 .card-2 .content-icon-card i {
+  background-color: #ff9400;
+  color: white;
+  border-radius: 20%;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.section-1 .card-2 .card-body-content h5 {
+  color: gray;
+  font-weight: bolder;
+  font-size: 11px;
+}
+
+.section-1 .card-2 .card-body-content p {
+  color: black;
+  font-weight: bolder;
+  font-size: 30px;
+}
+
+.section-1 .card-3 .content-icon-card i {
+  background-color: #f4083a;
+  color: white;
+  border-radius: 20%;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.section-1 .card-3 .card-body-content h5 {
+  color: gray;
+  font-weight: bolder;
+  font-size: 11px;
+}
+
+.section-1 .card-3 .card-body-content p {
+  color: black;
+  font-weight: bolder;
+  font-size: 30px;
+}
+
+/* section 2 */
+.section-2 .search-bar input:focus {
+  box-shadow: 0px 0px 1px 1px #8228fe;
+}
+
+.section-2 .favorites-container .card-fav {
+  width: 100%;
+  border: 1px solid transparent;
+  background-color: white;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+.section-2 .favorites-container .card-fav .fav-header {
+  background-color: #fffbeb;
+  width: 100%;
+  border-radius: 10px 10px 0 0;
+
+  padding: 20px;
+}
+
+.section-2 .favorites-container .card-fav .fav-header i {
+  color: white;
+  width: 40px;
+  height: 40px;
+  background-color: #ff9400;
+  border-radius: 20%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-right: 10px;
+}
+
+.section-2 .favorites-container .card-fav .fav-header h2 {
+  font-size: 20px;
+  font-weight: bolder;
+}
+
+.section-2 .favorites-container .card-fav .fav-header p {
+  font-size: 12px;
+  font-weight: lighter;
+  color: gray;
+}
+
+.section-2 .favorites-container .card-fav .contacts-list {
+  color: rgba(128, 128, 128, 0.582);
+  width: 80%;
+  height: fit-content;
+  margin: 30px auto;
+}
+
+.section-2 .favorites-container .card-fav .contact {
+  margin-bottom: 16px;
+  border: 1px solid transparent;
+  background-color: #f7f9fc;
+  border-radius: 10px;
+}
+
+.section-2 .favorites-container .card-fav .contacts-list .contact-badge {
+  border: 1px solid transparent;
+  border-radius: 8px;
+  padding: 20px;
+}
+
+.section-2 .favorites-container .card-fav .contacts-list .contact-badge h1 {
+  font-size: 14px;
+  font-weight: bolder;
+  color: white;
+  background-color: #8228fe;
+  width: 40px;
+  height: 40px;
+  border-radius: 20%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-right: 1px;
+}
+
+.section-2 .favorites-container .card-fav .contacts-list .contact-info h5 {
+  font-size: 14px;
+  font-weight: bolder;
+  color: black;
+  padding: 0;
+  margin: 0;
+  max-width: 105px;
+  overflow: hidden;
+}
+
+.section-2 .favorites-container .card-fav .contacts-list .contact-info p {
+  font-size: 12px;
+  font-weight: lighter;
+  color: gray;
+  padding: 0;
+  margin: 0;
+}
+
+.section-2 .favorites-container .card-fav .contacts-list .call button {
+  width: 30px;
+  height: 30px;
+  background-color: rgba(0, 128, 0, 0.514);
+  color: green;
+  border: 1px solid transparent;
+  border-radius: 20%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* emergency container */
+.section-2 .emergency-container .card-emergency {
+  width: 100%;
+  border: 1px solid transparent;
+  background-color: white;
+  border-radius: 10px;
+}
+
+.section-2 .emergency-container .card-emergency .emergency-header {
+  background-color: #f4083b5b;
+  width: 100%;
+  padding: 20px;
+  border-radius: 10px 10px 0 0;
+}
+
+.section-2 .emergency-container .card-emergency .emergency-header i {
+  color: white;
+  width: 40px;
+  height: 40px;
+  background-color: #f4083a;
+  border-radius: 20%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-right: 10px;
+}
+
+.section-2 .emergency-container .card-emergency .emergency-header h2 {
+  font-size: 20px;
+  font-weight: bolder;
+}
+
+.section-2 .emergency-container .card-emergency .emergency-header p {
+  font-size: 12px;
+  font-weight: lighter;
+  color: gray;
+}
+
+.section-2 .emergency-container .card-emergency .contacts-list {
+  color: rgba(128, 128, 128, 0.582);
+  width: 80%;
+  height: fit-content;
+  margin: 30px auto;
+}
+
+.section-2 .emergency-container .card-emergency .contact {
+  margin-bottom: 16px;
+  border: 1px solid transparent;
+  background-color: #f7f9fc;
+  border-radius: 10px;
+}
+
+.section-2 .emergency-container .card-emergency .contacts-list .contact-badge {
+  border: 1px solid transparent;
+  border-radius: 8px;
+  padding: 20px;
+}
+
+.section-2
+  .emergency-container
+  .card-emergency
+  .contacts-list
+  .contact-badge
+  h1 {
+  font-size: 14px;
+  font-weight: bolder;
+  color: white;
+  background-color: #8228fe;
+  width: 40px;
+  height: 40px;
+  border-radius: 20%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-right: 1px;
+}
+
+.section-2
+  .emergency-container
+  .card-emergency
+  .contacts-list
+  .contact-info
+  h5 {
+  font-size: 14px;
+  font-weight: bolder;
+  color: black;
+  padding: 0;
+  margin: 0;
+  max-width: 105px;
+  overflow: hidden;
+}
+
+.section-2 .emergency-container .card-emergency .contacts-list .contact-info p {
+  font-size: 12px;
+  font-weight: lighter;
+  color: gray;
+  padding: 0;
+  margin: 0;
+}
+
+.section-2 .emergency-container .card-emergency .contacts-list .call button {
+  width: 30px;
+  height: 30px;
+  background-color: #f4083b83;
+  color: red;
+  border: 1px solid transparent;
+  border-radius: 20%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.card-fav-empty {
+  width: 100%;
+  border: 1px solid transparent;
+  background-color: white;
+  border-radius: 10px;
+  padding: 20px;
+  text-align: center;
+  font-size: 14px;
+  font-weight: lighter;
+  color: gray;
+}
+
+.card-emergency-empty {
+  width: 100%;
+  border: 1px solid transparent;
+  background-color: white;
+  border-radius: 10px;
+  padding: 20px;
+  text-align: center;
+  font-size: 14px;
+  font-weight: lighter;
+  color: gray;
+}
+
+/* contact */
+.contact {
+  width: 100%;
+  border: 1px solid transparent;
+  border-radius: 10px;
+  padding: 10px;
+  margin-bottom: 10px;
+}
+
+.contact .contact-badge {
+  border: 1px solid transparent;
+  border-radius: 8px;
+  padding: 20px;
+  background-color: #8228fe;
+  width: 50px;
+  height: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-right: 1px;
+}
+
+.contact .contact-badge h1 {
+  font-size: 18px;
+  font-weight: bolder;
+  color: white;
+  margin: 0;
+  padding: 0;
+}
+
+.contact .contact-info h5 {
+  font-size: 18px;
+  font-weight: 500;
+  color: black;
+  padding: 0;
+  margin: 0;
+  margin-bottom: 5px;
+}
+
+.contact .contact-info i {
+  font-size: 14px;
+  color: #1c6aff;
+  background-color: #1c6bff6c;
+  width: 20px;
+  height: 20px;
+  border-radius: 20%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0;
+  padding: 0;
+}
+
+.contact .contact-info p {
+  font-size: 14px;
+  margin: 0;
+  padding: 0;
+  color: gray;
+  font-weight: 500;
+}
+
+.info-contact {
+  width: 100%;
+  border: 1px solid transparent;
+  border-radius: 10px;
+  padding: 20px;
+}
+
+.info-contact .contact-email i {
+  font-size: 14px;
+  color: #7f22fe;
+  background-color: #ede9fe;
+  width: 30px;
+  height: 30px;
+  border-radius: 20%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0;
+  padding: 0;
+}
+
+.info-contact .contact-email p {
+  font-size: 15px;
+  margin: 0;
+  padding: 0;
+  color: gray;
+  font-weight: 500;
+}
+
+.info-contact .contact-address i {
+  font-size: 14px;
+  color: #0d9f6e;
+  background-color: #d0fae5;
+  width: 30px;
+  height: 30px;
+  border-radius: 20%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0;
+  padding: 0;
+}
+
+.info-contact .contact-address p {
+  font-size: 15px;
+  margin: 0;
+  padding: 0;
+  color: gray;
+  font-weight: 500;
+}
+
+.contact-email {
+  margin-bottom: 10px;
+}
+
+.badge-contact-group {
+  width: 50px;
+  height: 35px;
+  background-color: #7f22fe;
+  font-size: 14px;
+  font-weight: 500;
+  text-align: center;
+  border: 1px solid transparent;
+  border-radius: 5px;
+  box-sizing: border-box;
+}
+
+.badge-contact-emergency {
+  width: fit-content;
+  padding: 3px;
+  background-color: #f4083b83;
+  font-size: 14px;
+  font-weight: 500;
+  text-align: center;
+  border: 1px solid transparent;
+  border-radius: 5px;
+  margin-left: 10px;
+}
+
+.badge-contact-emergency i {
+  font-size: 15px;
+  color: red;
+  padding: 5px;
+}
+
+.footer-contact {
+  background-color: #fafbfc;
+  width: 100%;
+  padding: 10px;
+  border-radius: 10px 0;
+}
+
+.footer-contact .left .call-icon i {
+  font-size: 14px;
+  color: #0d9f6e;
+  background-color: #d0fae5;
+  width: 30px;
+  height: 30px;
+  border-radius: 20%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0;
+  padding: 0;
+}
+
+.footer-contact .left .call-icon i:hover {
+  color: rgb(14, 201, 139);
+}
+
+.footer-contact .left .mail-icon i {
+  font-size: 14px;
+  color: #7f22fe;
+  background-color: #ede9fe;
+  width: 30px;
+  height: 30px;
+  border-radius: 20%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0;
+  padding: 0;
+}
+
+.footer-contact .left .mail-icon i:hover {
+  color: gold;
+}
+
+.footer-contact .left button,
+.footer-contact .left {
+  border: none;
+  background-color: transparent;
+}
+
+.footer-contact .right button {
+  border: none;
+  background-color: transparent;
+}
+
+.footer-contact .right .favorite button i {
+  font-size: 14px;
+  color: gray;
+  width: 30px;
+  height: 30px;
+  border-radius: 20%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0;
+  padding: 0;
+}
+
+.footer-contact .right .favorite button i:hover {
+  color: gold;
+  background-color: #ede9fe;
+}
+
+.footer-contact .right .emergency button i {
+  font-size: 14px;
+  color: gray;
+  width: 30px;
+  height: 30px;
+  border-radius: 20%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0;
+  padding: 0;
+}
+
+.footer-contact .right .emergency button i:hover {
+  color: red;
+  background-color: #f4083b83;
+}
+
+.footer-contact .right .edit button i {
+  font-size: 14px;
+  color: gray;
+  width: 30px;
+  height: 30px;
+  border-radius: 20%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0;
+  padding: 0;
+}
+
+.footer-contact .right .edit button i:hover {
+  color: rgba(0, 0, 255, 0.822);
+  background-color: rgba(0, 0, 255, 0.562);
+}
+
+.footer-contact .right .delete button i {
+  font-size: 14px;
+  color: gray;
+  width: 30px;
+  height: 30px;
+  border-radius: 20%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0;
+  padding: 0;
+}
+
+.footer-contact .right .delete button i:hover {
+  color: red;
+  background-color: #f4083b83;
+}
+
+.contact-badge .fav {
+  font-size: 13px;
+  background-color: gold;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  color: white;
+  border: 2px solid white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: absolute;
+  top: -5px;
+  right: -7px;
+}
+
+.contact-badge .emg {
+  font-size: 10px;
+  background-color: red;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  color: white;
+  border: 2px solid white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: absolute;
+  bottom: -6px;
+  right: -7px;
+}
+
+.astric {
+  color: red;
+  gap: 2px;
+}
+
+.form-check-label.favorite i {
+  color: gold;
+  width: 20px;
+  height: 20px;
+  gap: 10px;
+}
+
+.form-check-label.emergency i {
+  color: red;
+  width: 20px;
+  height: 20px;
+  gap: 10px;
+}
+
+.modal-footer button.cancel {
+  width: 48%;
+  background-color: gray;
+  color: black;
+  font-size: 14px;
+  font-weight: lighter;
+  text-align: center;
+  height: 60px;
+  border: none;
+  border-radius: 15px;
+}
+
+.modal-footer button.cancel:hover {
+  background-color: rgb(102, 101, 101);
+}
+
+.modal-footer button.save {
+  width: 48%;
+  background-color: #7f22fe;
+  color: white;
+  font-size: 14px;
+  font-weight: lighter;
+  text-align: center;
+  height: 60px;
+  border: none;
+  border-radius: 15px;
+}
+
+.modal-footer button.save:hover {
+  box-shadow: 5px 2px 21px 0px rgba(189, 46, 165, 0.07);
+}
+
+.empty-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 60px 20px;
+  border-radius: 12px;
+  width: 100%;
+  min-height: 300px;
+}
+
+.empty-section .empty-icon i {
+  font-size: 30px;
+  color: gray;
+  background-color: #6c757d8f;
+  border-radius: 12px;
+  width: 80px;
+  height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.empty-section h1 {
+  color: #343a40;
+  font-size: 24px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.empty-section p {
+  color: #6c757d;
+  font-size: 16px;
+  font-weight: 400;
+}
+
+.fav-active {
+  color: gold !important;
+}
+
+.emg-active {
+  color: red !important;
+}
